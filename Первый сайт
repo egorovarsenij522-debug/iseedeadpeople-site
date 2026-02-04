@@ -1,0 +1,162 @@
+
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>iseedeadpeople — неформальная стильная одежда</title>
+<meta name="description" content="iseedeadpeople — неформальная стильная одежда в готическом граффити стиле. Худи, футболки, зип-худи, лонгслив." />
+<meta property="og:title" content="iseedeadpeople" />
+<meta property="og:description" content="Неформальная стильная одежда в готическом граффити стиле." />
+<meta property="og:type" content="website" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext x='50' y='55' font-size='52' text-anchor='middle' fill='%23ffffff' font-family='Arial'%3Ei%3C/text%3E%3C/svg%3E" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <h1 class="logo">iseedeadpeople</h1>
+    <nav class="nav">
+      <a href="#products">Товары</a>
+      <a href="#about">О бренде</a>
+      <a href="#contact">Контакты</a>
+    </nav>
+  </div>
+</header>
+
+<section id="hero" class="hero">
+  <div class="container">
+    <h2 class="hero-title">неформальная стильная одежда</h2>
+    <p class="hero-sub">Готический граффити стиль. Черный, резкие контрасты, смелые силуэты.</p>
+    <a class="btn" href="#products">Посмотреть коллекцию</a>
+  </div>
+</section>
+
+<section id="products" class="products container">
+  <h3 class="section-title">Коллекция</h3>
+  <div class="grid">
+    <article class="card">
+      <div class="img placeholder">Худи</div>
+      <h4>Плюш худи</h4>
+      <p class="price">3999 ₽</p>
+      <p class="desc">Тёплое плюшевое худи с грубым граффити-принтом.</p>
+      <a class="buy" href="https://vk.com/arseniyapaapapapa" target="_blank" rel="noreferrer">Купить / ВК</a>
+    </article>
+
+    <article class="card">
+      <div class="img placeholder">Футболка</div>
+      <h4>Футболка — 1499 ₽</h4>
+      <p class="price">1499 ₽</p>
+      <p class="desc">Базовая футболка в стиле грunge с граффити-элементом.</p>
+      <a class="buy" href="https://vk.com/arseniyapaapapapa" target="_blank" rel="noreferrer">Купить / ВК</a>
+    </article>
+
+    <article class="card">
+      <div class="img placeholder">Футболка</div>
+      <h4>Футболка — 2222 ₽</h4>
+      <p class="price">2222 ₽</p>
+      <p class="desc">Футболка с принтом «скрипт-граффити» и грубыми краями.</p>
+      <a class="buy" href="https://vk.com/arseniyapaapapapa" target="_blank" rel="noreferrer">Купить / ВК</a>
+    </article>
+
+    <article class="card">
+      <div class="img placeholder">Футболка</div>
+      <h4>Футболка — 3000 ₽</h4>
+      <p class="price">3000 ₽</p>
+      <p class="desc">Лимитированная футболка с текстурой спрея.</p>
+      <a class="buy" href="https://vk.com/arseniyapaapapapa" target="_blank" rel="noreferrer">Купить / ВК</a>
+    </article>
+
+    <article class="card">
+      <div class="img placeholder">Зип-худи</div>
+      <h4>Зип-худи</h4>
+      <p class="price">3999 ₽</p>
+      <p class="desc">Удобное зип-худи с молнией, тёмные детали и шевроны.</p>
+      <a class="buy" href="https://vk.com/arseniyapaapapapa" target="_blank" rel="noreferrer">Купить / ВК</a>
+    </article>
+
+    <article class="card">
+      <div class="img placeholder">Лонгслив</div>
+      <h4>Лонгслив</h4>
+      <p class="price">4000 ₽</p>
+      <p class="desc">Лонгслив с удлинёнными рукавами, плотный материал.</p>
+      <a class="buy" href="https://vk.com/arseniyapaapapapa" target="_blank" rel="noreferrer">Купить / ВК</a>
+    </article>
+  </div>
+</section>
+
+<section id="about" class="about container">
+  <h3 class="section-title">О бренде</h3>
+  <p>iseedeadpeople — небольшая марка неформальной одежды в готическом граффити направлении. Мы делаем вещи для тех, кто любит чёрный цвет, контрасты и смелые принты.</p>
+</section>
+
+<section id="contact" class="contact container">
+  <h3 class="section-title">Контакты</h3>
+  <p>Связаться: <a href="https://vk.com/arseniyapaapapapa" target="_blank" rel="noreferrer">vk.com/arseniyapaapapapa</a></p>
+  <p>Заказы и оплата через ВК</p>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>© iseedeadpeople — все права не защищены</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+:root{
+  --bg:#0b0b0b;
+  --panel:#111;
+  --muted:#bdbdbd;
+  --accent:#e9e9e9;
+  --red:#c0392b;
+  --maxw:1100px;
+  --font-sans: 'Segoe UI', Roboto, Arial, sans-serif;
+  --font-graf: 'Impact', 'Anton', Arial, sans-serif;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background:linear-gradient(180deg,var(--bg),#080808);
+  color:var(--accent);
+  font-family:var(--font-sans);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  line-height:1.45;
+}
+.container{max-width:var(--maxw);margin:0 auto;padding:1rem}
+.site-header{background:transparent;padding:1rem 0;position:sticky;top:0;z-index:10}
+.logo{font-family:var(--font-graf);letter-spacing:1px;font-size:1.4rem;margin:0;color:var(--accent);text-shadow:0 2px 0 rgba(0,0,0,.6)}
+.nav a{color:var(--muted);text-decoration:none;margin-left:1rem;font-size:.95rem}
+.hero{padding:4rem 0;text-align:center}
+.hero-title{font-family:var(--font-graf);font-size:2rem;margin:.2rem 0;color:var(--accent);text-shadow:0 6px 10px rgba(0,0,0,.7)}
+.hero-sub{color:var(--muted);margin-bottom:1rem}
+.btn{display:inline-block;padding:.7rem 1.2rem;background:transparent;border:1px solid var(--accent);color:var(--accent);text-decoration:none;border-radius:6px}
+.section-title{font-family:var(--font-graf);font-size:1.2rem;margin:1rem 0;color:var(--accent)}
+.products .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
+.card{background:linear-gradient(180deg,rgba(255,255,255,0.02),rgba(255,255,255,0.01));padding:1rem;border:1px solid rgba(255,255,255,0.03);border-radius:8px;position:relative}
+.img.placeholder{height:170px;background:repeating-linear-gradient(45deg,#111 0 6px, #0b0b0b 6px 12px);display:flex;align-items:center;justify-content:center;color:var(--muted);font-weight:700;font-family:var(--font-graf);font-size:1.2rem;border-radius:6px;margin-bottom:.8rem}
+.price{color:var(--accent);font-weight:700;margin:0.2rem 0}
+.desc{color:var(--muted);font-size:.95rem}
+.buy{display:inline-block;margin-top:.6rem;padding:.45rem .7rem;background:transparent;border:1px solid var(--accent);color:var(--accent);text-decoration:none;border-radius:6px;font-size:.95rem}
+.about, .contact{padding:1rem 0}
+.site-footer{padding:1rem 0;text-align:center;color:var(--muted);border-top:1px solid rgba(255,255,255,0.02)}
+/* граффити-эффект при наведении */
+.card:hover .img.placeholder{transform:translateY(-6px) rotate(-1deg);box-shadow:0 10px 30px rgba(0,0,0,.7);transition:all .28s ease}
+/* адаптив */
+@media(max-width:600px){
+  .hero{padding:2.2rem 0}
+  .logo{font-size:1.1rem}
+}
+
+// Простейший скрипт для плавной прокрутки по ссылкам
+document.querySelectorAll('a[href^="#"]').forEach(a=>{
+  a.addEventListener('click', e=>{
+    e.preventDefault();
+    const id = a.getAttribute('href').slice(1);
+    const el = document.getElementById(id);
+    if(el) el.scrollIntoView({behavior:'smooth',block:'start'});
+  });
+});
